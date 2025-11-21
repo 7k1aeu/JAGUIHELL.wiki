@@ -19,4 +19,5 @@ JAGUIHELL はヘルシュライバー方式[https://ja.wikipedia.org/wiki/%E3%83
 === Windows （配布実行ファイル） ===
 * [JAGUIHELL.exe] をダウンロードして実行してください（Python を含むためファイルサイズが大きくなります）。
 
-=== Widows以外レポジトリからPythonソースコードを取得してPython環境で動作させてください ===
+=== Widows以外 ===
+レポジトリからPythonソースコードを取得してPython環境で動作させてください
