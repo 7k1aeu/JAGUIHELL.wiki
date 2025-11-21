@@ -3,7 +3,7 @@ JAGUIHELLのご紹介
 # JAGUIHELL
 
 == 概要 ==
-JAGUIHELL はヘルシュライバー方式[https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC]の文字送信ソフトウェアです。  
+JAGUIHELL はヘルシュライバー方式[https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC ヘルシュライバー:WikipediaJP]の文字送信ソフトウェアです。  
 日本語（漢字・かな）および ASCII の送信に対応しています。  
 送信フォーマットは汎用的な HELL 受信ソフトで受信可能な形式です。たとえばFldigiのHell＞Feld Hellのモードで受信できます。
 (HellはFAXのような画像通信ソフトのため送信側でフォントを持っていれば、受信側でフォントを持っている必要はありません。
